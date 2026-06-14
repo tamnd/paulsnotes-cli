@@ -1,0 +1,10 @@
+title       = "paulsnotes"
+baseURL     = "https://paulsnotes-cli.tamnd.com/"
+description = "A command line for paulsnotes."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/paulsnotes-cli"
